@@ -1,12 +1,12 @@
 {
   "meta": {
     "title": "Template Next.js",
-    "description": "Template Next.js 15 yang ketat dan siap produksi"
+    "description": "Template Next.js 16 yang ketat dan siap produksi"
   },
   "hero": {
     "badge": "Template Siap Produksi",
     "title": "Bangun cepat.\nRilis dengan percaya diri.",
-    "description": "Template Next.js 15 yang ketat dengan TypeScript, i18n, arsitektur berbasis komponen, Storybook, dan lapisan layanan yang bersih.",
+    "description": "Template Next.js 16 yang ketat dengan TypeScript, i18n, arsitektur berbasis komponen, Storybook, dan lapisan layanan yang bersih.",
     "ctaPrimary": "Mulai",
     "ctaSecondary": "Lihat Kode"
   },
@@ -22,7 +22,7 @@
       "description": "Setiap komponen ada di direktorinya sendiri dengan tipe TypeScript penuh, varian CVA, dan cerita Storybook."
     },
     "storybook": {
-      "title": "Storybook 8",
+      "title": "Storybook 11",
       "description": "Kembangkan dan dokumentasikan komponen secara terisolasi dengan pengujian a11y dan docs otomatis."
     },
     "services": {
